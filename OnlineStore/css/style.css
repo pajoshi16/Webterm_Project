@@ -1,0 +1,78 @@
+/* Global Dark Tech Theme */
+
+body {
+    background: #0d0d0d;
+    color: #e6e6e6;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Navbar */
+.navbar-dark .navbar-nav .nav-link {
+    color: #b3e7ff;
+    font-weight: 500;
+}
+
+    .navbar-dark .navbar-nav .nav-link:hover {
+        color: #00a3ff;
+        text-shadow: 0px 0px 8px #00a3ff;
+    }
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #0d0d0d, #001a2e);
+    padding: 80px 0;
+    text-align: center;
+    color: #bdeaff;
+}
+
+    .hero h1 {
+        font-size: 3rem;
+        color: #00a3ff;
+        text-shadow: 0px 0px 20px rgba(0, 163, 255, 0.7);
+    }
+
+/* Product Cards */
+.product-card {
+    background: #111;
+    border: 1px solid #0f2a3a;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+    .product-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0px 0px 20px rgba(0, 163, 255, 0.5);
+        border-color: #00a3ff;
+    }
+
+    .product-card img {
+        border-radius: 10px 10px 0 0;
+    }
+
+/* Buttons */
+.btn-tech {
+    background: #00a3ff;
+    color: #fff;
+    border: none;
+    transition: 0.3s;
+}
+
+    .btn-tech:hover {
+        background: #0085cc;
+        box-shadow: 0px 0px 10px #00a3ff;
+    }
+
+/* Footer */
+.footer {
+    padding: 30px;
+    background: #0a0a0a;
+    color: #9cc7dd;
+    text-align: center;
+}
+.banner-img {
+    width: 100%;
+    max-height: 420px; /* controls visible height */
+    object-fit: cover; /* keeps image from being cut */
+    margin-top: 20px; /* adds space below “Developed by…” line */
+    border-radius: 10px;
+}
